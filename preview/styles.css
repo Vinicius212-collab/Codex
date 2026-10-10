@@ -1,0 +1,4 @@
+.preview-notice{margin:40px auto 0;max-width:1152px;padding:20px 24px;background:#fff2c6;color:#574100;border:1px solid #e3c85f;border-radius:16px;position:relative;z-index:1;font-size:13px;line-height:1.6;text-align:center}
+.preview-notice strong,.preview-notice span{display:block}.preview-notice a{display:inline-block;margin-top:8px;text-decoration:underline;font-weight:700}
+.demo-portrait{width:56px;height:56px;background-image:url('portraits.png');background-size:300% 200%;background-repeat:no-repeat}
+.demo-review-label{font-size:10px;text-transform:uppercase;letter-spacing:.06em;font-weight:700;color:#786025;background:#fff7d9;border-radius:6px;padding:4px 8px;display:inline-block;margin:4px 0 12px}

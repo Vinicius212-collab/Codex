@@ -31,3 +31,4 @@ Regras permanentes: a tabela de jogos (duplas e confrontos) é fixa e nunca muda
 |---|---|---|
 | 07/12 12h40 | Site criado (versão 1), sem placares. Início 8:00, 17 min por jogo (editável). | backups/2026-12-07_v1_publicado-sem-placares.html |
 | 07/12 | A pedido, Paulo saiu da lista (antes de qualquer jogo, sem placares). Ficaram 12 atletas, então a tabela foi refeita: 33 jogos, 11 por atleta, ninguém folga. Fim previsto ~17h20 com 17 min por jogo. | backups/2026-12-07_v2_sem-paulo-12-atletas.html |
+| 07/12 | Layout: a seção Jogos passou para o topo, antes da Classificação. Tabela, nomes e placares não mudaram. | backups/2026-12-07_v3_jogos-primeiro.html |

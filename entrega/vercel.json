@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/rei-da-praia", "destination": "https://claude.ai/artifact/QKjLHWNJkSpTneXwvs6kDd", "permanent": false },
+    { "source": "/torneio-interno", "destination": "https://claude.ai/artifact/QKjLHWNJkSpTneXwvs6kDd", "permanent": false },
+    { "source": "/(.*)", "destination": "https://claude.ai/artifact/KrhjZmK3otvvZM61D92dTQ", "permanent": false }
+  ]
+}

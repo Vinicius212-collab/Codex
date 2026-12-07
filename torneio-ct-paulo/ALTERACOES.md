@@ -30,3 +30,4 @@ Horários em Brasília (UTC-3).
 - Chave B: Tobias/Duda, João/Letícia, Guilherme/Vitória, Becão/Duda
 - Chave C: Kauan/Poliana, João/Jerusa, Maiara/Gabriel, Vinicius/Tainara
 | 06/12 até 16h02 | — | Organizador (pelo site) | Torneio completo: grupos e mata-mata das 3 categorias lançados. Campeões: Fem Tainara/Jerusa, Masc Tobias/Daniel, Misto João/Jerusa. Cauana/Michele × Vitória/Larissa segue 13×21 (correção não confirmada) | backups/2026-12-06_16h02_final-torneio-completo.html |
+| 07/12 | — | Claude | Salva a classificação geral (estilo Brasileirão) das 3 categorias, só leitura, nada mudado no site | backups/2026-12-06_classificacao-geral.md |
